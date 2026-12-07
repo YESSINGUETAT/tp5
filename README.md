@@ -154,3 +154,23 @@ java -jar calcul-service/target/calcul-service-0.0.1-SNAPSHOT.jar --server.port=
 java -jar historique-service/target/historique-service-0.0.1-SNAPSHOT.jar --spring.profiles.active=dev
 java -jar gateway-service/target/gateway-service-0.0.1-SNAPSHOT.jar
 ```
+
+---
+
+## Captures d'écran finales (Swagger UI)
+
+1. **`calcul-service` (port 8081, profil `dev`) — `GET /calcul/config`**  
+   ![calcul-service 8081 profil dev - GET /calcul/config](captures/01_calcul_8081_dev_config.png)
+
+2. **`calcul-service` (port 8081, profil `dev`) — `GET /calcul/somme?a=150&b=1` (`400`)**  
+   ![calcul-service 8081 profil dev - GET /calcul/somme 400](captures/02_calcul_8081_dev_limite_400.png)
+
+3. **`calcul-service` (port 8083, profil `prod`) — `GET /calcul/config`**  
+   ![calcul-service 8083 profil prod - GET /calcul/config](captures/03_calcul_8083_prod_config.png)
+
+4. **`historique-service` (port 8082, profil `dev`) — `GET /operations/config`**  
+   ![historique-service 8082 profil dev - GET /operations/config](captures/04_historique_8082_dev_config.png)
+
+5. **`historique-service` (port 8082, profil `dev`) — `POST /operations` (`409`)**  
+   ![historique-service 8082 profil dev - POST /operations 409](captures/05_historique_8082_dev_plein_409.png)
+
